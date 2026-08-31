@@ -1,0 +1,5 @@
+Segment,Customers,AvgRecency,AvgFrequency,AvgMonetary,AvgOrderValue,AvgUniqueProducts,AvgCancellationRate
+High-Value Loyal,1450,64.32,16.52,9439.74,605.51,188.45,0.23
+Inactive Low-Value,774,376.59,1.29,161.11,128.46,10.93,0.05
+One-Time High-Volume,1083,337.42,1.09,572.12,496.42,28.09,0.09
+Regular,2571,168.52,4.21,1144.64,291.35,66.04,0.09
